@@ -33,7 +33,9 @@ export default function Home() {
     }
     if (window.location.pathname.includes('admin')) {
       setView('admin');
-    }
+    }if (window.location.search.includes('admin')) {
+  setView('admin');
+}
   }, []);
 
   async function verifyLicense(id) {
